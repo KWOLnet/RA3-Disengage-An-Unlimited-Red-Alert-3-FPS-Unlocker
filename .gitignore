@@ -1,0 +1,23 @@
+# Windows build products and local Python caches
+*.exe
+*.dll
+*.obj
+*.exp
+*.lib
+*.pdb
+*.res
+*.tmp
+__pycache__/
+
+# Local game installations, archives and playtest captures
+*.game
+*.game.*
+*.RA3Replay
+*.zip
+*.mp4
+/验证/
+/verification.json
+
+# Local distribution copy and UI copy reference
+/README.txt
+/补丁器提示原文.txt

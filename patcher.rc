@@ -1,0 +1,48 @@
+#pragma code_page(65001)
+#include <windows.h>
+1 RT_MANIFEST "patcher.manifest"
+201 RCDATA "patch-delta.bin"
+202 RCDATA "RA3Frame112.dll"
+203 RCDATA "ra3-layout-1.1.bin"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,4,0,0
+ PRODUCTVERSION 1,4,0,0
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+ FILEFLAGS 0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE 0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "FileDescription", "RA3 Disengage"
+            VALUE "FileVersion", "1.4"
+            VALUE "ProductName", "RA3 Disengage"
+            VALUE "ProductVersion", "1.4"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
+
+101 DIALOGEX 0, 0, 346, 179
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "RA3 Disengage 1.4"
+FONT 9, "Microsoft YaHei UI"
+BEGIN
+    LTEXT "游戏文件", -1, 12, 10, 250, 12
+    EDITTEXT 1001, 12, 27, 262, 16, ES_AUTOHSCROLL | ES_READONLY
+    PUSHBUTTON "选择文件…", 1002, 278, 26, 56, 18
+    LTEXT "最大帧率：", -1, 12, 56, 53, 12
+    COMBOBOX 1006, 69, 53, 82, 90, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT "选择游戏 Data 目录中的 .game 文件。", 1003, 12, 78, 322, 30
+    PUSHBUTTON "应用补丁 (Patch)", 1004, 144, 118, 90, 21, WS_DISABLED
+    PUSHBUTTON "还原原版 (Depatch)", 1005, 239, 118, 95, 21, WS_DISABLED
+    RTEXT "Powered by: KWonline", -1, 144, 147, 190, 11
+    RTEXT "Made by: Win! / Hardbass", -1, 144, 160, 190, 11
+END
