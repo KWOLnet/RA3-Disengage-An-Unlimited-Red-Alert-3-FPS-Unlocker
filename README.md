@@ -1,4 +1,4 @@
-# RA3 Disengage A Unlimited Red Alert 3 FPS Unlocker
+# RA3 Disengage — An Unlimited Red Alert 3 FPS Unlocker
 
 RA3 Disengage 1.4 是《命令与征服：红色警戒 3》Windows 版的帧率解锁补丁，可选择 60、90、120、144 FPS 或不限制帧率。补丁兼容基于 RA3 1.12 引擎的 MOD，并保留原版 15 Hz 战斗逻辑，让不同渲染帧率的玩家可以彼此联机，也可以与使用原版 30 FPS 客户端的玩家同步对战。
 
