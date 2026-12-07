@@ -34,7 +34,3 @@ python .\build_patcher.py "C:\Games\Red Alert 3\Data\ra3_1.12.game"
 - [install.py](install.py) 提供可选的并排安装方式。构建补丁器后，运行 `python install.py "游戏根目录"`，可通过 `RA3-Uncapped.cmd` 启动单独的高帧率副本。
 
 Powered by KWonline · Made by Win! / Hardbass
-
-## 贡献者 / Contributors
-
-Win! · Hardbass · Codex
